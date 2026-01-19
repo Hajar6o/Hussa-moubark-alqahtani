@@ -1,0 +1,15 @@
+/* تصميم الصفحة والخلفية */
+body {
+  text-align: center; /* يجعل كل العناصر في الوسط */
+  background: linear-gradient(#87ceeb, #fff); /* خلفية متدرجة من أزرق فاتح إلى أبيض */
+  font-family: Arial; /* خط الصفحة */
+  margin: 0;
+  padding: 0;
+}
+
+/* تصميم المستطيل الذي تظهر فيه اللعبة */
+canvas {
+  background: #f4f4f4; /* لون خلفية اللعبة */
+  border-radius: 10px; /* حواف مستديرة */
+  margin-top: 20px; /* مسافة بين العنوان وCanvas */
+}
